@@ -1,2 +1,2 @@
 # restaurant-web-simple
-restaurante wbe simple 
+restaurante web simple 
